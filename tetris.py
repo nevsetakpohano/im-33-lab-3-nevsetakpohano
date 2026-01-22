@@ -4,7 +4,7 @@ from collections import deque
 def find_connected_components(grid, width, height):
     visited = [[False] * width for _ in range(height)]
     components = []
-    
+# Перевірка гітхабу
     for y in range(height):
         for x in range(width):
             if grid[y][x] == 'p' and not visited[y][x]:
